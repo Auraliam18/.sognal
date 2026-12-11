@@ -1,4 +1,4 @@
-# Parameter search — 2026-12-10 15:57 UTC
+# Parameter search — 2026-12-11 17:06 UTC
 
 320 of 320 configurations measured, fitted on 200 markets and judged on 200 the engine never saw. 0s this run.
 
